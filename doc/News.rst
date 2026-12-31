@@ -13,7 +13,7 @@ Version 0.6.x (2026)
 
    .. rubric:: Documentation
 
-   * The documentation is built with pyTooling.Sphinx 1.4 and its common style.
+   * The documentation is built with pyTooling.Sphinx 1.6 and its common style.
 
 .. topic:: :gh:`v0.6.0 - 29.10.2026 <edaa-org/pySVModel/releases/v0.6.0>`
 
